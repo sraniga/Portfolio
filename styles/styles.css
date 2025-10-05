@@ -1,0 +1,85 @@
+@font-face {
+    font-family: InknutAntiqua;
+    src: url(../resources/InknutAntiqua-Regular.ttf);
+}
+
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+body {
+    margin: 0;
+    background-image: url("../img/background.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    background-color: rgb(78, 78, 78);
+    overscroll-behavior: none;
+}
+
+.navbar {
+    position: sticky;
+    top: 0px;
+    height: 50px;
+    background-color: rgba(78, 78, 78, 0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    color: white;
+    font-size: 20px;
+    font-family: InknutAntiqua;
+}
+
+.buttons :hover {
+    cursor: pointer;
+    color: lightgray;
+    font-size: 21px;
+}
+
+.initials {
+    color: white;
+    font-size: 20px;
+    font-family: InknutAntiqua;
+}
+
+.initials :hover {
+    cursor: pointer;
+    color: lightgray;
+    font-size: 21px;
+}
+
+.header {
+    text-align: center;
+    font-size: 70px;
+    margin-top: 150px;
+    margin-bottom: 50px;
+    color: white;
+    text-transform: uppercase;
+    font-family: InknutAntiqua;
+}
+
+.subheader {
+    text-align: center;
+    font-size: 40px;
+    color: white;
+    font-family: InknutAntiqua;
+}
+
+.subheader1 {
+    margin-bottom: 40px;
+}
+
+.subheader :hover {
+    text-decoration: underline;
+}

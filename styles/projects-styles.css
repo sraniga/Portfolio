@@ -1,0 +1,180 @@
+@font-face {
+    font-family: InknutAntiqua;
+    src: url(../resources/InknutAntiqua-Regular.ttf);
+}
+
+
+body {
+    margin: 0;
+    background-image: url("../img/banner.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 200px;
+    background-color: rgb(78, 78, 78);
+    overscroll-behavior: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    position: sticky;
+    top: 0px;
+    height: 50px;
+    background-color: rgba(78, 78, 78, 0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    color: white;
+    font-size: 20px;
+    font-family: InknutAntiqua;
+}
+
+.buttons :hover {
+    cursor: pointer;
+    color: lightgray;
+    font-size: 21px;
+}
+
+.initials {
+    color: white;
+    font-size: 20px;
+    font-family: InknutAntiqua;
+}
+
+.initials :hover {
+    cursor: pointer;
+    color: lightgray;
+    font-size: 21px;
+}
+
+.header {
+    text-align: left;
+    font-size: 35px;
+    color: white;
+    padding-left: 30px;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+    text-decoration: underline;
+    font-family: InknutAntiqua;
+}
+
+.subheader {
+    text-align: left;
+    font-size: 20px;
+    color: white;
+    padding-left: 30px;
+    margin-top: 0px;
+    padding-top: 0px;
+    font-family: InknutAntiqua;
+}
+
+.header-python {
+    text-align: left;
+    font-size: 30px;
+    color: white;
+    padding-left: 50px;
+    font-family: InknutAntiqua;
+    padding-top: 60px;
+}
+
+.header-python :hover {
+    color: lightgray;
+    font-size: 31px;
+}
+
+.content-python {
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+    padding-right: 50px;
+}
+
+.words-python {
+    font-size: 20px;
+    color: white;
+    font-family: InknutAntiqua;
+    padding-left: 70px;
+    padding-right: 100px;
+    padding-top: 70px;
+}
+
+.header-web-design {
+    text-align: left;
+    font-size: 30px;
+    color: white;
+    padding-left: 50px;
+    font-family: InknutAntiqua;
+    padding-top: 80px;
+}
+
+.header-web-design :hover {
+    color: lightgray;
+    font-size: 31px;
+}
+
+.content-web-design {
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+    padding-right: 70px;
+}
+
+.words-web-design {
+    font-size: 20px;
+    color: white;
+    font-family: InknutAntiqua;
+    padding-left: 70px;
+    padding-right: 100px;
+    padding-top: 70px;
+}
+
+.header-web-development {
+    text-align: left;
+    font-size: 30px;
+    color: white;
+    padding-left: 50px;
+    font-family: InknutAntiqua;
+    padding-top: 80px;
+}
+
+.header-web-development :hover {
+    color: lightgray;
+    font-size: 31px;
+}
+
+.content-web-development {
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+    padding-right: 70px;
+    padding-bottom: 40px;
+}
+
+.words-web-development {
+    font-size: 20px;
+    color: white;
+    font-family: InknutAntiqua;
+    padding-left: 70px;
+    padding-right: 100px;
+    padding-top: 70px;
+}
+
+.footer {
+    text-align: left;
+    background-color: rgb(61, 61, 61);
+    color: white;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 20px;
+}

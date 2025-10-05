@@ -1,0 +1,113 @@
+@font-face {
+    font-family: InknutAntiqua;
+    src: url(../resources/InknutAntiqua-Regular.ttf);
+}
+
+
+
+body {
+    margin: 0;
+    background-image: url("../img/banner.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 200px;
+    background-color: rgb(78, 78, 78);
+    overscroll-behavior: none;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    position: sticky;
+    top: 0px;
+    height: 50px;
+    background-color: rgba(78, 78, 78, 0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    color: white;
+    font-size: 20px;
+    font-family: InknutAntiqua;
+}
+
+.buttons :hover {
+    cursor: pointer;
+    color: lightgray;
+    font-size: 21px;
+}
+
+.initials {
+    color: white;
+    font-size: 20px;
+    font-family: InknutAntiqua;
+}
+
+.initials :hover {
+    cursor: pointer;
+    color: lightgray;
+    font-size: 21px;
+}
+
+.header {
+    text-align: left;
+    font-size: 35px;
+    color: white;
+    padding-left: 30px;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+    text-decoration: underline;
+    font-family: InknutAntiqua;
+}
+
+.subheader {
+    text-align: left;
+    font-size: 20px;
+    color: white;
+    padding-left: 30px;
+    margin-top: 0px;
+    padding-top: 0px;
+    font-family: InknutAntiqua;
+}
+
+.content {
+    font-family: InknutAntiqua;
+    color: white;
+    padding-top: 50px;
+    padding-left: 190px;
+    padding-right: 190px;
+    padding-bottom: 50px;
+    font-size: 22px;
+}
+
+.introduction {
+    text-align: center;
+}
+
+.interests {
+    text-align: center;
+    padding-top: 50px;
+}
+
+.footer {
+    text-align: left;
+    background-color: rgb(61, 61, 61);
+    color: white;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 20px;
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+}
